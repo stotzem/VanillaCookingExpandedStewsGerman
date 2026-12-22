@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VCE_StewCooking.label>Eintopfkochen</VCE_StewCooking.label>
+    <VCE_StewCooking.description>Eintopf ist ein sehr nahrhaftes Gericht, das in großen Mengen über dem Feuer gekocht wird. Diese Forschung schaltet auch den holzbefeuerten Eintopfkessel frei, der zum Kochen von Eintöpfen nötig ist.</VCE_StewCooking.description>
+    <!-- Whole list, like vanilla German: adds the _with_of/_with_to forms German grammar needs. -->
+    <VCE_StewCooking.generalRules.rulesStrings>
+        <li>subject->Herd und Herz</li>
+        <li>subject_story->die Tradition des Eintopfkochens pflegte und Gemeinschaft und Küche an der Wärme eines gemeinsamen Topfes zusammenbrachte</li>
+        <li>subject_story->Techniken für Eintöpfe entwickelte, die nicht nur nähren, sondern auch nach kulturellem Erbe und Zusammenhalt schmecken</li>
+        <li>subject_story->den holzbefeuerten Kessel einführte, ein unverzichtbares Werkzeug, um diese herzhaften Gerichte auf traditionelle Weise zuzubereiten</li>
+        <li>subject_gerund->die Pflege von Körper und Seele durch die gemeinschaftliche Kunst des Eintopfkochens</li>
+        <li>subject_gerund_with_of->der Pflege von Körper und Seele durch die gemeinschaftliche Kunst des Eintopfkochens</li>
+        <li>subject_gerund_with_to->zur Pflege von Körper und Seele durch die gemeinschaftliche Kunst des Eintopfkochens</li>
+    </VCE_StewCooking.generalRules.rulesStrings>
+</LanguageData>

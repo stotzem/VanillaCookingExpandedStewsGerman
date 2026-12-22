@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VCE_UncookedStewSimple.label>ungekochter einfacher Eintopf</VCE_UncookedStewSimple.label>
+    <VCE_UncookedStewSimple.description>Ein ungekochter einfacher Eintopf. Er muss in einem Eintopfkessel gekocht werden, damit er essbar wird.</VCE_UncookedStewSimple.description>
+
+    <VCE_CookedStewSimple.label>einfacher Eintopf</VCE_CookedStewSimple.label>
+    <VCE_CookedStewSimple.description>Ein einfacher Eintopf, langsam aus wenigen Zutaten gekocht.</VCE_CookedStewSimple.description>
+
+    <VCE_UncookedStewFine.label>ungekochter leckerer Eintopf</VCE_UncookedStewFine.label>
+    <VCE_UncookedStewFine.description>Ein ungekochter leckerer Eintopf. Er muss in einem Eintopfkessel gekocht werden, damit er essbar wird.</VCE_UncookedStewFine.description>
+
+    <VCE_CookedStewFine.label>leckerer Eintopf</VCE_CookedStewFine.label>
+    <VCE_CookedStewFine.description>Ein komplexer Eintopf, sorgfältig aus einer Vielzahl von Zutaten zusammengestellt.</VCE_CookedStewFine.description>
+
+    <VCE_UncookedStewLavish.label>ungekochter üppiger Eintopf</VCE_UncookedStewLavish.label>
+    <VCE_UncookedStewLavish.description>Ein ungekochter üppiger Eintopf. Er muss in einem Eintopfkessel gekocht werden, damit er essbar wird.</VCE_UncookedStewLavish.description>
+
+    <VCE_CookedStewLavish.label>üppiger Eintopf</VCE_CookedStewLavish.label>
+    <VCE_CookedStewLavish.description>Ein kulinarisches Meisterwerk. Dieser Eintopf nährt Körper, Geist und Seele.</VCE_CookedStewLavish.description>
+</LanguageData>

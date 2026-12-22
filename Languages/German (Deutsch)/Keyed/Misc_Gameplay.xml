@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- Stews -->
+
+    <VCE_InsertStewDesc>Zu kochender Eintopf</VCE_InsertStewDesc>
+
+    <VCE_StartStewInsertion>Eintopf bringen</VCE_StartStewInsertion>
+    <VCE_StartStewInsertionDesc>Bringe einen Eintopf zum Eintopfkessel, um mit dem Kochen zu beginnen.</VCE_StartStewInsertionDesc>
+
+    <VCE_CancelBringingStew>Eintopf nicht bringen</VCE_CancelBringingStew>
+    <VCE_CancelBringingStewDesc>Bricht das Bringen des Eintopfs zum Eintopfkessel ab.</VCE_CancelBringingStewDesc>
+
+    <VCE_StewFailurePower>Der Eintopf ist verdorben, weil der Eintopfkessel keinen Brennstoff mehr hatte.</VCE_StewFailurePower>
+    <VCE_StewFailurePowerWarning>Der Eintopf verdirbt schnell, weil der Eintopfkessel keinen Brennstoff hat.</VCE_StewFailurePowerWarning>
+
+    <VCE_FinishedSimpleStew>Ein einfacher Eintopf ist fertig und wartet darauf, abgeholt zu werden.</VCE_FinishedSimpleStew>
+    <VCE_FinishedFineStew>Ein leckerer Eintopf ist fertig und wartet darauf, abgeholt zu werden.</VCE_FinishedFineStew>
+    <VCE_FinishedLavishStew>Ein üppiger Eintopf ist fertig und wartet darauf, abgeholt zu werden.</VCE_FinishedLavishStew>
+</LanguageData>

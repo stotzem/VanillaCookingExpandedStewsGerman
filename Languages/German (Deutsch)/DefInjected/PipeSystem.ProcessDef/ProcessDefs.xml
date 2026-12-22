@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VCE_SimpleStewRecipe.label>Einfachen Eintopf kochen</VCE_SimpleStewRecipe.label>
+    <VCE_SimpleStewRecipe.description>Macht aus einem ungekochten einfachen Eintopf 10 gekochte einfache Eintöpfe.</VCE_SimpleStewRecipe.description>
+
+    <VCE_FineStewRecipe.label>Leckeren Eintopf kochen</VCE_FineStewRecipe.label>
+    <VCE_FineStewRecipe.description>Macht aus einem ungekochten leckeren Eintopf 10 gekochte leckere Eintöpfe.</VCE_FineStewRecipe.description>
+
+    <VCE_LavishStewRecipe.label>Üppigen Eintopf kochen</VCE_LavishStewRecipe.label>
+    <VCE_LavishStewRecipe.description>Macht aus einem ungekochten üppigen Eintopf 10 gekochte üppige Eintöpfe.</VCE_LavishStewRecipe.description>
+</LanguageData>

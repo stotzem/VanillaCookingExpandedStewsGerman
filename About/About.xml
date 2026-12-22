@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ModMetaData>
+    <packageId>keitetsu.VanillaCookingExpandedStews.german</packageId>
+    <name>Vanilla Cooking Expanded - Stews German / Deutsch (1.7)</name>
+    <author>keitetsu (stotzem)</author>
+    <modVersion>1.7.0</modVersion>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>VanillaExpanded.VCookEStews</packageId>
+            <displayName>Vanilla Cooking Expanded - Stews</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2134312965</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>VanillaExpanded.VCookEStews</li>
+    </loadAfter>
+    <description>German translation for Vanilla Cooking Expanded - Stews by Oskar Potocki.
+
+Deutsche Übersetzung für Vanilla Cooking Expanded - Stews von Oskar Potocki.</description>
+</ModMetaData>

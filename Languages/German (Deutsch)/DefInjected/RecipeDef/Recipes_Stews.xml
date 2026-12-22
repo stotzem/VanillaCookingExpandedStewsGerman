@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VCE_CookStewSimple.label>einfachen Eintopf vorbereiten</VCE_CookStewSimple.label>
+    <VCE_CookStewSimple.description>Bereite einen ungekochten einfachen Eintopf vor, schnell gemacht aus wenigen Zutaten.</VCE_CookStewSimple.description>
+    <VCE_CookStewSimple.jobString>Bereitet einfachen Eintopf vor.</VCE_CookStewSimple.jobString>
+
+    <VCE_CookStewFine.label>leckeren Eintopf vorbereiten</VCE_CookStewFine.label>
+    <VCE_CookStewFine.description>Bereite einen ungekochten leckeren Eintopf vor, sorgfältig aus einer Vielzahl von Zutaten zusammengestellt.</VCE_CookStewFine.description>
+    <VCE_CookStewFine.jobString>Bereitet leckeren Eintopf vor.</VCE_CookStewFine.jobString>
+
+    <VCE_CookStewLavish.label>üppigen Eintopf vorbereiten</VCE_CookStewLavish.label>
+    <VCE_CookStewLavish.description>Bereite einen ungekochten üppigen Eintopf vor. Ein kulinarisches Meisterwerk: Dieser Eintopf nährt Körper, Geist und Seele.</VCE_CookStewLavish.description>
+    <VCE_CookStewLavish.jobString>Bereitet üppigen Eintopf vor.</VCE_CookStewLavish.jobString>
+</LanguageData>
